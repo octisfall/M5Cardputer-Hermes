@@ -2,6 +2,14 @@
 
 Hermes records voice notes and saves text notes on microSD. It also provides a local wireless file manager, a system monitor, and optional conversations through a compatible Hermes bridge.
 
+## English interface
+
+| Home | Settings | System monitor · CPU |
+| --- | --- | --- |
+| ![Home showing the recorder and wireless disk shortcut](docs/screenshots/home-en.png) | ![Settings with English selected](docs/screenshots/settings-en.png) | ![CPU tab with a load graph and task usage](docs/screenshots/cpu-en.png) |
+
+Rendered from the firmware at 240 × 135. The CPU graph and task readings use sample data.
+
 ## Controls
 
 | Key | Action |
