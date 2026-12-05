@@ -231,7 +231,7 @@ constexpr uint32_t RecordOrb = 0xE52D46;
 constexpr uint32_t ReplyOrb = 0x2278F6;
 // On the indexed frame, drawing colors are palette slots. The palette stores
 // the same RGB colors as the LCD, including the theme swatches.
-constexpr Theme FrameColors{nullptr, 0, 1, 2, 3, 4, 5};
+constexpr Theme FrameColors{{nullptr, nullptr}, 0, 1, 2, 3, 4, 5};
 constexpr uint32_t FirstSwatch = 6;
 constexpr uint32_t LevelTrackGray = 0x686868;
 constexpr uint32_t SwitchGreen = 0x4CD964;
@@ -253,7 +253,8 @@ struct ScreenRegion {
 ScreenRegion dirtyRegion{};
 
 const Theme& activeTheme() {
-    return Themes[themeIndex];}
+    return Themes[themeIndex];
+}
 
 const Theme& themeColors() {
     return frameBuffer ? FrameColors : activeTheme();
